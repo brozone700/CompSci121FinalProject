@@ -1,5 +1,5 @@
 # CompSci121FinalProject
-##LETSGOGAMBLING
+## LETSGOGAMBLING
 ```mermaid
 classDiagram
     class HasMenu["HasMenu (interface)"] {
