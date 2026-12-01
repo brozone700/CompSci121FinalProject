@@ -32,7 +32,7 @@ public class Blackjack extends Game {
         Card upCard = deck.deal();
         dealerHand.addCard(upCard);
         playerHand.addCard(deck.deal());
-        dealerHand.addCard(deck.deal());   // dealer's hidden card
+        dealerHand.addCard(deck.deal());
         System.out.println("\nDealer shows: " + upCard);
     }
 
